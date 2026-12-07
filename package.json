@@ -1,0 +1,16 @@
+{
+  "name": "dummy-indonesia",
+  "version": "0.1.0",
+  "description": "Data dummy khas Indonesia: nama, nomor HP per operator, alamat + kode pos, perusahaan, plat nomor. Zero dependency, seedable, dengan CLI.",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "bin": { "dummy-indonesia": "bin/cli.js" },
+  "files": ["src", "bin"],
+  "scripts": {
+    "test": "node --test test/index.test.js"
+  },
+  "keywords": ["faker", "dummy", "fake-data", "indonesia", "seed", "testing", "mock", "id_ID"],
+  "repository": { "type": "git", "url": "git+https://github.com/ismailjamiljauhari/dummy-indonesia.git" },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
